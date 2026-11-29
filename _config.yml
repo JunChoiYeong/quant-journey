@@ -1,0 +1,8 @@
+title: Quant Journey
+description: From econometrics to quantitative investing. Curriculum, framework, labs, and research journal.
+theme: jekyll-theme-cayman
+exclude:
+  - src
+  - labs
+  - requirements.txt
+  - pyproject.toml
