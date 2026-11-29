@@ -2,13 +2,11 @@
 title: Quant Journey
 ---
 
-# Quant Journey
-
 **From econometrics to quantitative investing.** A personal research lab: a structured curriculum, a framework that turns investment lenses into measurable signals, runnable labs on free data, and a research journal.
 
 ## Start here
 
-| | |
+| Section | What's inside |
 |---|---|
 | **[Curriculum](curriculum.md)** | 12-month roadmap from math refresh to a published capstone, econometrics first |
 | **[Quant framework](framework.md)** | Balance sheet, macro, geopolitics, policy decisions, and sentiment as quant signals |
