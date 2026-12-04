@@ -21,6 +21,8 @@ Built for someone who wants **econometrics as the backbone**. Pace assumes ~10 h
 
 ## Phase 0 - Tooling and math refresh (weeks 1-4)
 
+**Study pack:** [phase0/](phase0/README.md) (day-by-day plan, exercises with self-checks, quiz)
+
 | Topic | What to know | Resource |
 |---|---|---|
 | Python | pandas, numpy, matplotlib, functions, virtual envs | McKinney, *Python for Data Analysis* (free online, 3rd ed.) |

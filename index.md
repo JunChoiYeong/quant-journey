@@ -8,6 +8,7 @@ title: Quant Journey
 
 | Section | What's inside |
 |---|---|
+| **[Phase 0 study pack](phase0/README.md)** | Current phase: 4-week day-by-day plan, self-checking exercises, quiz |
 | **[Curriculum](curriculum.md)** | 12-month roadmap from math refresh to a published capstone, econometrics first |
 | **[Quant framework](framework.md)** | Balance sheet, macro, geopolitics, policy decisions, and sentiment as quant signals |
 | **[Data sources](data-sources.md)** | Free data: FRED, Ken French, SEC EDGAR, EPU, GPR, and more |
@@ -32,7 +33,7 @@ title: Quant Journey
 
 ## Progress
 
-- [ ] Phase 0 - Tooling and math refresh
+- [ ] **Phase 0 - Tooling and math refresh** (in progress since 2026-11-30 · [study pack](phase0/README.md))
 - [ ] Phase 1 - Econometrics core
 - [ ] Phase 2 - Financial time series
 - [ ] Phase 3 - Asset pricing and factor models
