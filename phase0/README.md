@@ -4,12 +4,14 @@ title: Phase 0 - Tooling and math refresh
 
 # Phase 0: Tooling and math refresh (4 weeks, ~10 h/week)
 
-[Home](../index.md) · [Curriculum](../curriculum.md) · [Quiz](quiz.md) · [Week 2 guide](week2_git_and_lab01.md)
+[Home](../index.md) · **[Start here: coding from zero](start-here.md)** · [Curriculum](../curriculum.md) · [Quiz](quiz.md) · [Week 2 guide](week2_git_and_lab01.md)
 
 **Started:** 2026-11-30 · **Target finish:** 2026-12-27
 
 By the end you can: run and explain a factor regression, use git like a professional,
 see OLS as a projection, and reason about risk with probability and simulation.
+
+> **New to coding?** Read [Start here: coding from zero](start-here.md) first (30 min).
 
 ## How each exercise file works
 
